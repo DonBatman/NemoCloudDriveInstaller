@@ -32,3 +32,5 @@ GNOME Online Accounts (GVFS) frequently suffers from slow directory refreshes, r
 *(Optional Terminal Install)*:
 ```bash
 sudo apt install ./nemo-cloud-setup.deb
+
+Enjoy!
