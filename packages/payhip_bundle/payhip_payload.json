@@ -1,0 +1,38 @@
+{
+  "target": "payhip",
+  "title": "Nemo Cloud Drive Setup (v1.0.0)",
+  "price": 3.99,
+  "currency": "CAD",
+  "category": "Productivity",
+  "tags": [
+    "Nemo",
+    "file",
+    "manager",
+    "rclone",
+    "cloud",
+    "drive",
+    "storage"
+  ],
+  "short_description": "Set up cloud drives in Nemo",
+  "description": "Set up cloud drives in Nemo",
+  "changelog": "",
+  "assets": {
+    "icon.png": "/home/serfdon/Public/Projects/NemoCloudDriveInstaller/assets/icon.png",
+    "box.png": "/home/serfdon/Public/Projects/NemoCloudDriveInstaller/assets/box.png"
+  },
+  "packages": [
+    {
+      "file_name": "nemo-cloud-drives_1.0.0_amd64.deb",
+      "file_path": "/home/serfdon/Public/Projects/NemoCloudDriveInstaller/packages/nemo-cloud-drives_1.0.0_amd64.deb",
+      "size_bytes": 1414238,
+      "sha256": "52e8a593962b9edc528fd898fbcf54e3eaa0b85958cd70dedbe57c5e57c1ae25"
+    },
+    {
+      "file_name": "nemo-cloud-setup.deb",
+      "file_path": "/home/serfdon/Public/Projects/NemoCloudDriveInstaller/packages/nemo-cloud-setup.deb",
+      "size_bytes": 4452,
+      "sha256": "951fa590579a7fd967dc2320d00f46a0d2614a83c9c420c2821eb08a2c6980e0"
+    }
+  ],
+  "upload_url": "https://payhip.com/product/add/digital"
+}

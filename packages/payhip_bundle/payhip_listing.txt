@@ -1,0 +1,21 @@
+Title: Nemo Cloud Drive Setup (v1.0.0)
+Price: 3.99 CAD
+Category: Productivity
+Tags: Nemo, file, manager, rclone, cloud, drive, storage
+Website: https://myappsbydon.com
+GitHub: https://github.com/DonBatman/NemoCloudDriveInstaller
+
+--- Short Description ---
+Set up cloud drives in Nemo
+
+--- Full Description ---
+Set up cloud drives in Nemo
+
+--- Changelog ---
+
+
+--- Packages to Upload ---
+- /home/serfdon/Public/Projects/NemoCloudDriveInstaller/packages/nemo-cloud-drives_1.0.0_amd64.deb
+- /home/serfdon/Public/Projects/NemoCloudDriveInstaller/packages/nemo-cloud-setup.deb
+
+--- Assets to Upload ---
