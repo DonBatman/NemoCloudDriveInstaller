@@ -1,0 +1,13 @@
+name: NemoCloudDriveInstaller
+slug: nemoclouddriveinstaller
+version: 1.0.0
+type: app
+price: 0.00
+currency: CAD
+category: Apps
+tags: Nemo, file, manager, rclone, cloud, drive, storage
+github_url: https://github.com/DonBatman/NemoCloudDriveInstaller
+website_url: https://myappsbydon.com
+short_description: Set up cloud drives in Nemo
+description: Add your cloud drives to Nemo using rclone. Easily add your accounts and they show in the left column as a drive.
+changelog: None
