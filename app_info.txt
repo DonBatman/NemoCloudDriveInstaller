@@ -2,7 +2,7 @@ name: NemoCloudDriveInstaller
 slug: nemoclouddriveinstaller
 version: 1.0.0
 type: app
-price: 0.00
+price: 3.99
 currency: CAD
 category: Apps
 tags: Nemo, file, manager, rclone, cloud, drive, storage
